@@ -1,0 +1,16 @@
+/* Fuentes alojadas en el proyecto (licencia SIL OFL en assets/fonts) */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('../../assets/fonts/inter-latin.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Nunito';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('../../assets/fonts/nunito-latin.woff2') format('woff2');
+}
