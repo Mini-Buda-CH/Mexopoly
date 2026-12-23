@@ -114,6 +114,8 @@ function colocarFicha(capa, i) {
 
 // Brinco en arco de una casilla a otra
 function brincar(capa, desde, hasta, ms, altura) {
+  // La ficha toca el piso al 85% del brinco
+  sonarBrinco((ms * 0.85) / 1000);
   const ficha = capa.querySelector('.piece');
   const sombra = capa.querySelector('.sombra');
   const a = puntoDe(desde, ficha);

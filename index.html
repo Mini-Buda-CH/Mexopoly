@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Turista Mexicano</title>
+    <link rel="icon" type="image/png" href="assets/img/favicon.png" />
     <link rel="stylesheet" href="src/styles/fuentes.css" />
     <link rel="stylesheet" href="src/styles/tokens.css" />
     <link rel="stylesheet" href="src/styles/base.css" />
@@ -73,6 +74,14 @@
       <symbol id="i-animacion-off" viewBox="0 0 24 24">
         <path d="M12 3v4M12 17v4M3 12h4M17 12h4" />
         <path d="m4 4 16 16" />
+      </symbol>
+      <symbol id="i-sonido" viewBox="0 0 24 24">
+        <path d="M4 9v6h4l5 4V5L8 9z" />
+        <path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" />
+      </symbol>
+      <symbol id="i-sonido-off" viewBox="0 0 24 24">
+        <path d="M4 9v6h4l5 4V5L8 9z" />
+        <path d="m17 9.5 5 5M22 9.5l-5 5" />
       </symbol>
       <symbol id="i-lupa" viewBox="0 0 24 24">
         <circle cx="11" cy="11" r="7" />
@@ -174,6 +183,16 @@
               aria-label="Apagar animación"
             >
               <svg class="ico" aria-hidden="true"><use href="#i-animacion" /></svg>
+            </button>
+            <button
+              class="btn icon"
+              id="btn-sonido"
+              onclick="toggleSonido()"
+              aria-pressed="true"
+              data-tip="Sonido encendido (M)"
+              aria-label="Apagar sonido"
+            >
+              <svg class="ico" aria-hidden="true"><use href="#i-sonido" /></svg>
             </button>
           </div>
           <div id="log-area" role="log" aria-live="polite"></div>
@@ -291,6 +310,7 @@
     <script src="src/features/hipoteca.js"></script>
     <script src="src/features/venta.js"></script>
     <script src="src/features/guardado.js"></script>
+    <script src="src/ui/sonidos.js"></script>
     <script src="src/ui/animacion.js"></script>
     <script src="src/ui/efectos.js"></script>
     <script src="src/ui/tablero.js"></script>

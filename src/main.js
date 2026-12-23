@@ -10,6 +10,7 @@ window.onload = () => {
     togglePanel(true);
   }
   cargarAnimacion();
+  cargarSonido();
   mostrarPartidaGuardada();
   // Un clic en el tablero salta la animación
   document.getElementById('board-wrap').addEventListener(
@@ -40,6 +41,10 @@ document.addEventListener('keydown', e => {
   }
   if (e.key.toUpperCase() === 'A' && G.players && !modalAbierto()) {
     toggleAnimacion();
+    return;
+  }
+  if (e.key.toUpperCase() === 'M' && G.players && !modalAbierto()) {
+    toggleSonido();
     return;
   }
   if (!G.players || G.over || G.animando) {

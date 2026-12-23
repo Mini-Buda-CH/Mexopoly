@@ -15,6 +15,7 @@ function rollDice() {
   G.lastDiceSum = d1 + d2;
   G.diceRolled = true;
   G.extraTurn = false;
+  sonarDados();
   if (animacionActiva()) {
     animarDados().then(sigue => {
       if (sigue) {

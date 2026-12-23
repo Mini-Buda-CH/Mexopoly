@@ -22,8 +22,9 @@
   padding: 0;
 }
 
-/* Animación apagada */
-#btn-animacion[aria-pressed='false'] {
+/* Animación o sonido apagado */
+#btn-animacion[aria-pressed='false'],
+#btn-sonido[aria-pressed='false'] {
   color: var(--color-greyple);
 }
 
